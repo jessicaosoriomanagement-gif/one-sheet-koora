@@ -1,0 +1,33 @@
+name: Actualizar números y top 5
+on:
+  schedule:
+    - cron: "0 11 * * *"   # todos los días, 6:00 a.m. Colombia
+  workflow_dispatch:
+    inputs:
+      spotify_monthly: { description: "Oyentes mensuales Spotify (opcional)", required: false }
+      tiktok:          { description: "Seguidores TikTok (opcional)", required: false }
+      instagram:       { description: "Seguidores Instagram (opcional)", required: false }
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node scripts/update-stats.mjs
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          TIKTOK_TOKEN: ${{ secrets.TIKTOK_TOKEN }}
+          SPOTIFY_MONTHLY: ${{ inputs.spotify_monthly }}
+          MANUAL_TIKTOK: ${{ inputs.tiktok }}
+          MANUAL_INSTAGRAM: ${{ inputs.instagram }}
+      - name: Guardar cambios
+        run: |
+          git config user.name "koora-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add stats.json top5.json
+          git diff --cached --quiet || (git commit -m "Actualizar números" && git push)
