@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-20",
   "tracks": [
     {
       "id": "7MR39rAMsRts5sNkk0JtFD",
@@ -23,18 +23,18 @@
       "preview": "https://p.scdn.co/mp3-preview/d5c765ef56dde45a3c60677ec90d24b718486a82"
     },
     {
+      "id": "1D6ZvB1xDNOmSiYKHLpSTH",
+      "title": "CHIKITITA",
+      "artists": "Koora",
+      "cover": "https://i.scdn.co/image/ab67616d0000b27349649977cc99b77e44689324",
+      "preview": "https://p.scdn.co/mp3-preview/d8b8116d75d8ce08c1f6b6c46faeab7841799424"
+    },
+    {
       "id": "6K75iq9H9Ztb56RBU3bJB5",
       "title": "Pa Ke Bailes",
       "artists": "Dongo, Issairo, Koora, Penchi",
       "cover": "https://i.scdn.co/image/ab67616d0000b273c8ad00bafef9f4ec1e8d8c8f",
       "preview": "https://p.scdn.co/mp3-preview/2cd09a715e08e681a88aca6cfacfa490c790dcd4"
-    },
-    {
-      "id": "7gwuN2GyPfwML7zff5BbXB",
-      "title": "DRIPP",
-      "artists": "Koora, Adje, Penchi",
-      "cover": "https://i.scdn.co/image/ab67616d0000b27387fb51f80e054a78ba57b7e0",
-      "preview": "https://p.scdn.co/mp3-preview/8853a3f3f7368353e53aec7c5209c923f54c0c3e"
     }
   ]
 }
