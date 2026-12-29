@@ -1,40 +1,40 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "tracks": [
     {
       "id": "7MR39rAMsRts5sNkk0JtFD",
       "title": "W&B",
       "artists": "Hector Nazza, Koora, Zaider",
       "cover": "https://i.scdn.co/image/ab67616d0000b27343bc26aa61179c13196cea47",
-      "preview": "https://p.scdn.co/mp3-preview/dfd3d9cca43a0ee74827ff22a8c77df382dbc0f0"
+      "preview": "https://p.scdn.co/mp3-preview/dfd3d9cca43a0ee74827ff22a8c77df382dbc0f0.mp3"
     },
     {
       "id": "5xF7qkNUrfZlbVHMsCpxuH",
       "title": "ICONIC",
       "artists": "JS Beatz, Koora",
       "cover": "https://i.scdn.co/image/ab67616d0000b273f32296af221621cdcc3e33ea",
-      "preview": "https://p.scdn.co/mp3-preview/960ae7ad7c87ed6f0a272ee4ca5b3fe88841585f"
+      "preview": "https://p.scdn.co/mp3-preview/960ae7ad7c87ed6f0a272ee4ca5b3fe88841585f.mp3"
     },
     {
       "id": "1D6ZvB1xDNOmSiYKHLpSTH",
       "title": "CHIKITITA",
       "artists": "Koora",
       "cover": "https://i.scdn.co/image/ab67616d0000b27349649977cc99b77e44689324",
-      "preview": "https://p.scdn.co/mp3-preview/d8b8116d75d8ce08c1f6b6c46faeab7841799424"
+      "preview": "https://p.scdn.co/mp3-preview/d8b8116d75d8ce08c1f6b6c46faeab7841799424.mp3"
     },
     {
       "id": "1fdCGfr6ptMunffFAbbvUc",
       "title": "FROST REMIX",
       "artists": "Koora, Conep",
       "cover": "https://i.scdn.co/image/ab67616d0000b273bbeed63c51cc4f3dbdf1ba5f",
-      "preview": "https://p.scdn.co/mp3-preview/d5c765ef56dde45a3c60677ec90d24b718486a82"
+      "preview": "https://p.scdn.co/mp3-preview/d5c765ef56dde45a3c60677ec90d24b718486a82.mp3"
     },
     {
       "id": "3YMR4FFu8kat6Uud4hs6Ag",
       "title": "FROST",
       "artists": "Koora",
       "cover": "https://i.scdn.co/image/ab67616d0000b27370090691b0345c3669bb6cda",
-      "preview": "https://p.scdn.co/mp3-preview/b6939d9303b120beb9235cf5b04bdba200f185a6"
+      "preview": "https://p.scdn.co/mp3-preview/b6939d9303b120beb9235cf5b04bdba200f185a6.mp3"
     }
   ]
 }
